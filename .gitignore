@@ -1,0 +1,25 @@
+# AWS credentials — NEVER commit these
+.aws/
+*.csv.credentials
+aws-credentials.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+venv/
+.venv/
+
+# Spark
+derby.log
+metastore_db/
+spark-warehouse/
+
+# Data files (too large for git)
+data/raw/
+data/processed/
+
+# OS
+.DS_Store
+.idea/
